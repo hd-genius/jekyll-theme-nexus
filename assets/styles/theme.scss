@@ -1,0 +1,32 @@
+---
+---
+
+@import url('https://fonts.cdnfonts.com/css/liberation-mono');
+
+body {
+    font-family: "Liberation Mono", Consolas, "Courier New", Courier, monospace;
+}
+
+@media (prefers-color-scheme: light) {
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .item-link {
+        border-color: black;
+        color: black;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: black;
+        color: white;
+    }
+
+    .item-link {
+        border-color: white;
+        color: white;
+    }
+}
