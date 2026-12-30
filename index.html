@@ -1,0 +1,27 @@
+---
+layout: default
+---
+
+
+<h1 id="title">{{ site.title }}</h1>
+<img id="preview-image" src="{{ site.preview_image }}" />
+<p id="tagline">{{ site.tagline }}</p>
+<ul id="item-link-list">
+    {% for link in site.links %}
+        <li>
+            <a class="item-link" href="{{ link.url }}">{{ link.text }}</a>
+        </li>
+    {% endfor %}
+</ul>
+<ul id="social-link-list">
+    {% for social_link in site.social_links %}
+        {% if social_link.platform == "facebook" %}
+            {% assign image_src = "/assets/logos/facebook_contrast.svg" %}
+        {% elsif social_link.platform == "instagram" %}
+            {% assign image_src = "/assets/logos/instagram_contrast.svg" %}
+        {% endif %}
+        <li>
+            <a class="social-link" href="{{social_link.url}}"><img src="{{ image_src }}" /></a>
+        </li>
+    {% endfor %}
+</ul>

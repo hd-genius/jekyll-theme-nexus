@@ -1,0 +1,37 @@
+title: Jekyll Theme Nexus
+preview_image: /assets/logos/nexus.svg
+tagline: jekyll-theme-nexus is your personal, self-hosted replacement for sites like linktree
+description: >- # this means to ignore newlines until "url:"
+  Write an awesome description for your new site here. You can edit this
+  line in _config.yml. It will appear in your document head meta (for
+  Google search results) and in your feed.xml site description.
+
+url: "https://jekyll-theme-nexus.hdgenius.me"
+baseurl: ""
+
+links:
+  - text: HDGenius's Github
+    url: https://github.com/hd-genius
+  - text: Source Code
+    url: https://github.com/hd-genius/jekyll-theme-nexus
+
+social_links:
+  - platform: facebook
+    url: https://www.facebook.com/phoenix.tech.shop/
+  - platform: instagram
+    url: https://www.instagram.com/phoenix.tech.shop
+
+email: roythomasstewart@gmail.com
+
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - docs
